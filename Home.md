@@ -24,7 +24,7 @@ $ ./test.sh # При наличии
 * Зафиксируйте изменения и запушьте ветку в репозиторий:
 ```bash
 $ git commit -am "Completed"
-$ git push origin issue-1
+$ git push --set-upstream origin issue-1
 ...
 remote: Create a pull request for 'issue-1' on GitHub by visiting:
 remote:      https://github.com/vskurikhin/test/pull/new/issue-1
