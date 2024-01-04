@@ -14,6 +14,7 @@ $ git checkout -b issue-1
 ```
 * Проверьте, что следующие команды завершаются успешно:
 ```bash
+$ cd issue-1
 $ golangci-lint run .
 $ go test -v -count=1 -race -timeout=1m .
 $ ./test.sh # При наличии
