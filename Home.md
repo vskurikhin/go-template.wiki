@@ -5,7 +5,7 @@
 * Новый репозиторий должен быть **публичным**.
 * Склонируйте репозиторий (например `test`):
 ```bash
-$ git clone https://github.com/vskurikhin/go-template.git
+$ git clone https://github.com/vskurikhin/test.git
 ```
 * Создайте ветку
 ```bash
